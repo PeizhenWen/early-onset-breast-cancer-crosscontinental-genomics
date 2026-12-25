@@ -1,0 +1,38 @@
+{
+  "code/00_probe_cohorts.py": {
+    "bytes": 4351,
+    "sha256": "f04c79c1a064f5e883b338731c69437c03e5944b1d4a39aef07084495ecccf07"
+  },
+  "code/01_download_full_data.py": {
+    "bytes": 23236,
+    "sha256": "3942a96ca4c7317eba49e7ca7d2d605d2b67e552e54d7ba9ec6f9fdc58c28757"
+  },
+  "code/02_analyze_crosscontinental.py": {
+    "bytes": 142518,
+    "sha256": "921e3281680a649bb3479ea5fe4ad70a95f0c2daf2bb2a7d719126a1e3275aeb"
+  },
+  "code/02b_r_survival_analysis.R": {
+    "bytes": 57199,
+    "sha256": "7b0c2b0fb976be91dffd4eab232a73e68c4b9f607bc2eebad4abe980d5dabe4b"
+  },
+  "code/04_make_figures.py": {
+    "bytes": 46382,
+    "sha256": "3c73ad0172a2cf399c759eb742c16d7da9255064fbd0298bfcb742af6244bf11"
+  },
+  "results/master_results.json": {
+    "bytes": 608097,
+    "sha256": "c80042d2d69189da2db1feb71e7fc8501453dcd0ccc208c841c397fef06d29a8"
+  },
+  "results/r_survival_results.json": {
+    "bytes": 66347,
+    "sha256": "5eb2b637bcd1e6d9b69749be3bbd77a4d5fe021a382a3973f5b5e3c5bf5a950d"
+  },
+  "results/table1_cohort_age_standardization.csv": {
+    "bytes": 2805,
+    "sha256": "4fec6ce1266565b4729cd47a550b4c48127a43c93e5085a1719f7c7b71bd398f"
+  },
+  "results/table7_multiverse_sensitivity.csv": {
+    "bytes": 2092,
+    "sha256": "773f6b8948be093a03c57fb312e13ce1ec012daf1c9d68078c442ea58d09e90e"
+  }
+}

@@ -1,0 +1,25 @@
+spec,n,events,or,ci_low,ci_high,p
+HER2+ (Asian vs White): Primary (<40 & >=50),3214,482,1.07,0.775,1.477,0.6820991873981557
+HER2+ (Asian vs White): All ages,4317,673,1.187,0.915,1.539,0.1968924788005637
+HER2+ (Asian vs White): Cutpoint <45 vs >=50,3692,566,1.154,0.866,1.538,0.32816400758872444
+HER2+ (Asian vs White): Stage I-III only,3487,504,1.085,0.802,1.469,0.5966927003029874
+HER2+ (Asian vs White): Stage IV only,830,169,1.674,0.988,2.835,0.055340578546163366
+HER2+ (Asian vs White): Primary tumors only,2289,323,0.871,0.586,1.294,0.49499358648292446
+HER2+ (Asian vs White): Metastatic biopsies only,1996,340,1.569,1.1,2.239,0.012958605083031927
+TNBC (Black vs White): Primary (<40 & >=50),3313,626,2.388,1.89,3.016,2.902122986370159e-13
+TNBC (Black vs White): All ages,4444,806,2.281,1.866,2.788,8.881784197001252e-16
+TNBC (Black vs White): Cutpoint <45 vs >=50,3803,708,2.31,1.861,2.868,3.352873534367973e-14
+TNBC (Black vs White): Stage I-III only,3581,599,2.541,2.029,3.182,4.440892098500626e-16
+TNBC (Black vs White): Stage IV only,863,207,1.567,1.008,2.436,0.04617528676218363
+TNBC (Black vs White): Primary tumors only,2359,465,2.845,2.184,3.705,8.659739592076221e-15
+TNBC (Black vs White): Metastatic biopsies only,2050,333,1.711,1.241,2.359,0.0010386996123941117
+GATA3 mut (Early-onset <40 vs >=50),3611,523,2.003,1.636,2.451,1.5993428803540155e-11
+CDH1 mut (Early-onset <40 vs >=50),3611,511,0.172,0.117,0.254,0.0
+TP53 mut (Early-onset <40 vs >=50),3611,1399,1.293,1.102,1.518,0.0016025889965751716
+GATA3 mut (Early-onset <45 vs >=50),4163,612,1.757,1.472,2.097,4.1988412746718495e-10
+CDH1 mut (Early-onset <45 vs >=50),4163,551,0.253,0.194,0.329,0.0
+TP53 mut (Early-onset <45 vs >=50),4163,1632,1.248,1.092,1.427,0.0011507060527069513
+GATA3 mut (Early-onset <50 vs >=50),4876,725,1.618,1.379,1.9,3.843401819025871e-09
+CDH1 mut (Early-onset <50 vs >=50),4876,641,0.396,0.327,0.48,0.0
+TP53 mut (Early-onset <50 vs >=50),4876,1908,1.179,1.048,1.327,0.00624785354677182
+PIK3CA mut (Black vs White): All ages (subtype+purity adj),4444,1588,0.767,0.627,0.939,0.010107352829243244
