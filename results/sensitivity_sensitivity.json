@@ -1,0 +1,596 @@
+{
+  "A44_01_taiwan_paired": {
+    "paired_n": 138,
+    "full_clinical_n": 140,
+    "unpaired_missing_pam50": {
+      "LumA": 1,
+      "TNBC": 1
+    },
+    "ihc_lumb1_of_her2neg_lum_paired": {
+      "k": 56,
+      "n": 94,
+      "pct": 59.57
+    },
+    "ihc_lumb1_of_her2neg_lum_full140": {
+      "k": 56,
+      "n": 95,
+      "pct": 58.95
+    },
+    "pam50_lumb_of_lum_paired": {
+      "k": 42,
+      "n": 96,
+      "pct": 43.75
+    },
+    "assay_gap_paired_pp": 15.82,
+    "ihc_paired_vs_eur_pam50": {
+      "or": 2.452,
+      "p": 2.2076527856338307e-05
+    },
+    "doubly_luminal_paired_n85": {
+      "n": 85,
+      "ihc_lumb1_k": 47,
+      "ihc_lumb1_pct": 55.29,
+      "pam50_lumb_k": 35,
+      "pam50_lumb_pct": 41.18,
+      "diff_pp": 14.12,
+      "ihc_lumb1_to_pam50_luma": 18,
+      "ihc_luma_to_pam50_lumb": 6,
+      "exact_mcnemar_p": 0.02266
+    },
+    "doubly_luminal_incl_lumb2_n95": {
+      "n": 95,
+      "ihc_lumb_k": 57,
+      "pam50_lumb_k": 42,
+      "discordant": [
+        21,
+        6
+      ],
+      "exact_mcnemar_p": 0.00592
+    }
+  },
+  "A44_02_msk_age_check": {
+    "n_total": 5352,
+    "n_age_dx_finite": 5350,
+    "n_ehr3": 4876,
+    "n_ehr3_age_dx_finite": 4876,
+    "min_age_seq_minus_age_dx_yr": 0.0,
+    "max_age_seq_minus_age_dx_yr": 32.9309,
+    "n_age_dx_gt_age_seq": 0,
+    "pct_verified_of_5352": 99.96,
+    "missing_rows": [
+      {
+        "ehr_race": "Other_Unknown",
+        "stage_init": "Missing",
+        "OS_yr": 0.2109586729166666
+      },
+      {
+        "ehr_race": "Other_Unknown",
+        "stage_init": "Missing",
+        "OS_yr": 2.8136955466666667
+      }
+    ]
+  },
+  "A44_04_standardization_sensitivity": {
+    "weights_13bins": {
+      "CHN": {
+        "20-24": 0.071725,
+        "25-29": 0.087201,
+        "30-34": 0.105074,
+        "35-39": 0.092886,
+        "40-44": 0.086162,
+        "45-49": 0.105367,
+        "50-54": 0.10983,
+        "55-59": 0.089654,
+        "60-64": 0.070937,
+        "65-69": 0.069242,
+        "70-74": 0.046086,
+        "75-79": 0.029537,
+        "80+": 0.036298
+      },
+      "SWE": {
+        "20-24": 0.070082,
+        "25-29": 0.087802,
+        "30-34": 0.088887,
+        "35-39": 0.080422,
+        "40-44": 0.078504,
+        "45-49": 0.081975,
+        "50-54": 0.083531,
+        "55-59": 0.078431,
+        "60-64": 0.07134,
+        "65-69": 0.069107,
+        "70-74": 0.070921,
+        "75-79": 0.057841,
+        "80+": 0.081155
+      },
+      "GBR": {
+        "20-24": 0.07615,
+        "25-29": 0.083651,
+        "30-34": 0.084706,
+        "35-39": 0.085637,
+        "40-44": 0.079633,
+        "45-49": 0.083984,
+        "50-54": 0.08926,
+        "55-59": 0.084215,
+        "60-64": 0.075524,
+        "65-69": 0.067701,
+        "70-74": 0.065079,
+        "75-79": 0.049193,
+        "80+": 0.075267
+      },
+      "CAN": {
+        "20-24": 0.0781,
+        "25-29": 0.084146,
+        "30-34": 0.08647,
+        "35-39": 0.086324,
+        "40-44": 0.082319,
+        "45-49": 0.080006,
+        "50-54": 0.082792,
+        "55-59": 0.090234,
+        "60-64": 0.08552,
+        "65-69": 0.073719,
+        "70-74": 0.060692,
+        "75-79": 0.04332,
+        "80+": 0.066357
+      },
+      "KOR": {
+        "20-24": 0.073527,
+        "25-29": 0.077452,
+        "30-34": 0.073048,
+        "35-39": 0.085526,
+        "40-44": 0.088989,
+        "45-49": 0.098244,
+        "50-54": 0.099908,
+        "55-59": 0.097193,
+        "60-64": 0.089191,
+        "65-69": 0.064528,
+        "70-74": 0.049033,
+        "75-79": 0.042087,
+        "80+": 0.061276
+      }
+    },
+    "ea_all_n_outside_20_120": 0,
+    "taiwan_467_std_with_CHN": {
+      "n": 467,
+      "std_lt40_pct": 16.26,
+      "n_outside_20_120": 0
+    },
+    "taiwan_467_std_with_KOR": {
+      "n": 467,
+      "std_lt40_pct": 19.55,
+      "n_outside_20_120": 0
+    },
+    "ea_with_KOR_proxy_for_taiwan_weighted_std_pct": 17.55,
+    "metabric_std_with_GBR": {
+      "n": 2498,
+      "std_lt40_pct": 6.36,
+      "n_outside_20_120": 0
+    },
+    "metabric_std_with_CAN": {
+      "n": 2498,
+      "std_lt40_pct": 6.25,
+      "n_outside_20_120": 0
+    },
+    "ea_pooled_then_std_pct": 15.61,
+    "ea_cohort_weighted_avg_std_pct": 15.81,
+    "ea_weighted_avg_pct_explained": 5.9,
+    "strict_lt40_EA_vs_METABRIC_only": {
+      "ea_crude": 16.46,
+      "ea_std": 15.61,
+      "mb_crude": 6.53,
+      "mb_std": 6.36,
+      "crude_gap_pp": 9.93,
+      "sym_std_gap_pp": 9.25,
+      "pct_explained_one_sided": 8.6,
+      "pct_explained_symmetric": 6.8
+    }
+  },
+  "A44_08_age_stratified_subtypes": {
+    "<40": {
+      "n": 839,
+      "TNBC": {
+        "intercept": {
+          "coef": -1.5125,
+          "se": 0.1432,
+          "or": 0.22,
+          "ci_low": 0.166,
+          "ci_high": 0.292,
+          "p": 0.0
+        },
+        "Asian_vs_White": {
+          "coef": -0.0618,
+          "se": 0.2713,
+          "or": 0.94,
+          "ci_low": 0.552,
+          "ci_high": 1.6,
+          "p": 0.8198367152491532
+        },
+        "Black_vs_White": {
+          "coef": 0.0754,
+          "se": 0.2746,
+          "or": 1.078,
+          "ci_low": 0.63,
+          "ci_high": 1.847,
+          "p": 0.7835580815167043
+        },
+        "stage4": {
+          "coef": 0.4688,
+          "se": 0.2219,
+          "or": 1.598,
+          "ci_low": 1.034,
+          "ci_high": 2.469,
+          "p": 0.034616424478358
+        },
+        "sample_met": {
+          "coef": -0.2366,
+          "se": 0.1831,
+          "or": 0.789,
+          "ci_low": 0.551,
+          "ci_high": 1.13,
+          "p": 0.19637230988559562
+        }
+      },
+      "HER2+": {
+        "intercept": {
+          "coef": -1.4694,
+          "se": 0.1383,
+          "or": 0.23,
+          "ci_low": 0.175,
+          "ci_high": 0.302,
+          "p": 0.0
+        },
+        "Asian_vs_White": {
+          "coef": -0.1636,
+          "se": 0.2581,
+          "or": 0.849,
+          "ci_low": 0.512,
+          "ci_high": 1.408,
+          "p": 0.5260928203527515
+        },
+        "Black_vs_White": {
+          "coef": 0.4349,
+          "se": 0.2394,
+          "or": 1.545,
+          "ci_low": 0.966,
+          "ci_high": 2.47,
+          "p": 0.06929253151940618
+        },
+        "stage4": {
+          "coef": 0.9216,
+          "se": 0.1966,
+          "or": 2.513,
+          "ci_low": 1.709,
+          "ci_high": 3.695,
+          "p": 2.7758189158344493e-06
+        },
+        "sample_met": {
+          "coef": 0.0486,
+          "se": 0.1685,
+          "or": 1.05,
+          "ci_low": 0.755,
+          "ci_high": 1.461,
+          "p": 0.7730964283272133
+        }
+      },
+      "HR+/HER2-": {
+        "intercept": {
+          "coef": 0.5496,
+          "se": 0.115,
+          "or": 1.733,
+          "ci_low": 1.383,
+          "ci_high": 2.17,
+          "p": 1.7503322615741723e-06
+        },
+        "Asian_vs_White": {
+          "coef": 0.1694,
+          "se": 0.2153,
+          "or": 1.185,
+          "ci_low": 0.777,
+          "ci_high": 1.807,
+          "p": 0.43141883191726693
+        },
+        "Black_vs_White": {
+          "coef": -0.376,
+          "se": 0.2186,
+          "or": 0.687,
+          "ci_low": 0.447,
+          "ci_high": 1.054,
+          "p": 0.08548729336263738
+        },
+        "stage4": {
+          "coef": -1.0471,
+          "se": 0.1886,
+          "or": 0.351,
+          "ci_low": 0.243,
+          "ci_high": 0.508,
+          "p": 2.8044022215567566e-08
+        },
+        "sample_met": {
+          "coef": 0.112,
+          "se": 0.145,
+          "or": 1.119,
+          "ci_low": 0.842,
+          "ci_high": 1.486,
+          "p": 0.43971839243266686
+        }
+      }
+    },
+    ">=50": {
+      "n": 2772,
+      "TNBC": {
+        "intercept": {
+          "coef": -1.5892,
+          "se": 0.0722,
+          "or": 0.204,
+          "ci_low": 0.177,
+          "ci_high": 0.235,
+          "p": 0.0
+        },
+        "Asian_vs_White": {
+          "coef": 0.1091,
+          "se": 0.199,
+          "or": 1.115,
+          "ci_low": 0.755,
+          "ci_high": 1.648,
+          "p": 0.5834366349805558
+        },
+        "Black_vs_White": {
+          "coef": 1.0895,
+          "se": 0.1341,
+          "or": 2.973,
+          "ci_low": 2.286,
+          "ci_high": 3.866,
+          "p": 4.440892098500626e-16
+        },
+        "stage4": {
+          "coef": 0.6317,
+          "se": 0.1132,
+          "or": 1.881,
+          "ci_low": 1.507,
+          "ci_high": 2.348,
+          "p": 2.369250640121834e-08
+        },
+        "sample_met": {
+          "coef": -0.3814,
+          "se": 0.103,
+          "or": 0.683,
+          "ci_low": 0.558,
+          "ci_high": 0.836,
+          "p": 0.00021166579581910483
+        }
+      },
+      "HER2+": {
+        "intercept": {
+          "coef": -2.1061,
+          "se": 0.0868,
+          "or": 0.122,
+          "ci_low": 0.103,
+          "ci_high": 0.144,
+          "p": 0.0
+        },
+        "Asian_vs_White": {
+          "coef": 0.2569,
+          "se": 0.2113,
+          "or": 1.293,
+          "ci_low": 0.855,
+          "ci_high": 1.956,
+          "p": 0.2240304296592941
+        },
+        "Black_vs_White": {
+          "coef": 0.2006,
+          "se": 0.1748,
+          "or": 1.222,
+          "ci_low": 0.868,
+          "ci_high": 1.722,
+          "p": 0.25110423398709125
+        },
+        "stage4": {
+          "coef": 0.2107,
+          "se": 0.1315,
+          "or": 1.235,
+          "ci_low": 0.954,
+          "ci_high": 1.598,
+          "p": 0.10916619337661992
+        },
+        "sample_met": {
+          "coef": 0.3022,
+          "se": 0.1139,
+          "or": 1.353,
+          "ci_low": 1.082,
+          "ci_high": 1.691,
+          "p": 0.007995376253835174
+        }
+      },
+      "HR+/HER2-": {
+        "intercept": {
+          "coef": 0.9506,
+          "se": 0.061,
+          "or": 2.587,
+          "ci_low": 2.296,
+          "ci_high": 2.916,
+          "p": 0.0
+        },
+        "Asian_vs_White": {
+          "coef": -0.2097,
+          "se": 0.1632,
+          "or": 0.811,
+          "ci_low": 0.589,
+          "ci_high": 1.117,
+          "p": 0.19897057746291136
+        },
+        "Black_vs_White": {
+          "coef": -0.9674,
+          "se": 0.1261,
+          "or": 0.38,
+          "ci_low": 0.297,
+          "ci_high": 0.487,
+          "p": 1.687538997430238e-14
+        },
+        "stage4": {
+          "coef": -0.5692,
+          "se": 0.098,
+          "or": 0.566,
+          "ci_low": 0.467,
+          "ci_high": 0.686,
+          "p": 6.358105375525724e-09
+        },
+        "sample_met": {
+          "coef": 0.1004,
+          "se": 0.0849,
+          "or": 1.106,
+          "ci_low": 0.936,
+          "ci_high": 1.306,
+          "p": 0.23683849886081165
+        }
+      }
+    }
+  },
+  "A44_10_proteomic_interaction": {
+    "Proliferation_CellCycle": {
+      "n_genes": 13,
+      "tw_d_ci": {
+        "d": -0.312,
+        "ci_low": -0.695,
+        "ci_high": 0.071,
+        "se": 0.196
+      },
+      "cptac_d_ci": {
+        "d": 0.784,
+        "ci_low": 0.304,
+        "ci_high": 1.264,
+        "se": 0.245
+      },
+      "diff_d_cptac_minus_tw": 1.096,
+      "diff_d_ci": [
+        0.481,
+        1.711
+      ],
+      "diff_d_z_p": 0.00048,
+      "ols_inter_beta_z": 0.74,
+      "ols_inter_ci_hc3": [
+        0.318,
+        1.162
+      ],
+      "ols_inter_p_hc3": 0.00059,
+      "ols_inter_p_classical": 0.00024
+    },
+    "Luminal_ER_Signaling": {
+      "n_genes": 4,
+      "tw_d_ci": {
+        "d": 0.236,
+        "ci_low": -0.146,
+        "ci_high": 0.618,
+        "se": 0.195
+      },
+      "cptac_d_ci": {
+        "d": -0.232,
+        "ci_low": -0.7,
+        "ci_high": 0.236,
+        "se": 0.239
+      },
+      "diff_d_cptac_minus_tw": -0.468,
+      "diff_d_ci": [
+        -1.073,
+        0.137
+      ],
+      "diff_d_z_p": 0.12921,
+      "ols_inter_beta_z": -0.367,
+      "ols_inter_ci_hc3": [
+        -0.854,
+        0.119
+      ],
+      "ols_inter_p_hc3": 0.13857,
+      "ols_inter_p_classical": 0.12872
+    },
+    "HER2_PI3K_AKT": {
+      "n_genes": 5,
+      "tw_d_ci": {
+        "d": -0.046,
+        "ci_low": -0.427,
+        "ci_high": 0.335,
+        "se": 0.194
+      },
+      "cptac_d_ci": {
+        "d": 0.083,
+        "ci_low": -0.384,
+        "ci_high": 0.55,
+        "se": 0.238
+      },
+      "diff_d_cptac_minus_tw": 0.129,
+      "diff_d_ci": [
+        -0.473,
+        0.731
+      ],
+      "diff_d_z_p": 0.67439,
+      "ols_inter_beta_z": 0.074,
+      "ols_inter_ci_hc3": [
+        -0.356,
+        0.505
+      ],
+      "ols_inter_p_hc3": 0.7345,
+      "ols_inter_p_classical": 0.68073
+    },
+    "Immune_Interferon": {
+      "n_genes": 8,
+      "tw_d_ci": {
+        "d": 0.064,
+        "ci_low": -0.317,
+        "ci_high": 0.445,
+        "se": 0.195
+      },
+      "cptac_d_ci": {
+        "d": 0.134,
+        "ci_low": -0.333,
+        "ci_high": 0.602,
+        "se": 0.239
+      },
+      "diff_d_cptac_minus_tw": 0.07,
+      "diff_d_ci": [
+        -0.535,
+        0.675
+      ],
+      "diff_d_z_p": 0.82047,
+      "ols_inter_beta_z": 0.056,
+      "ols_inter_ci_hc3": [
+        -0.406,
+        0.519
+      ],
+      "ols_inter_p_hc3": 0.81098,
+      "ols_inter_p_classical": 0.80724
+    },
+    "Housekeeping_Control": {
+      "n_genes": 5,
+      "tw_d_ci": {
+        "d": 0.056,
+        "ci_low": -0.325,
+        "ci_high": 0.437,
+        "se": 0.195
+      },
+      "cptac_d_ci": {
+        "d": 0.062,
+        "ci_low": -0.405,
+        "ci_high": 0.529,
+        "se": 0.238
+      },
+      "diff_d_cptac_minus_tw": 0.006,
+      "diff_d_ci": [
+        -0.597,
+        0.609
+      ],
+      "diff_d_z_p": 0.98444,
+      "ols_inter_beta_z": 0.01,
+      "ols_inter_ci_hc3": [
+        -0.375,
+        0.396
+      ],
+      "ols_inter_p_hc3": 0.95778,
+      "ols_inter_p_classical": 0.95368
+    }
+  },
+  "A44_13_msk_stage_x_race_interaction": {
+    "model": "coxph(Surv(OS_yr, OS_event) ~ ehr_race * stage4 + ns(age_dx, 3) + dx_lag_yr + strata(subtype_std, stage_init, sample_met, dx_lag_bin))",
+    "Black_x_Stage4_hr": 1.32,
+    "Black_x_Stage4_p": 0.089,
+    "Asian_x_Stage4_hr": 0.806,
+    "Asian_x_Stage4_p": 0.3095
+  }
+}
